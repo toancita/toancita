@@ -3,9 +3,6 @@
 <div align="left">
 
   # toan ☆ frontend developer-ish
-i make things and occasionally they work.<br>
-
-**Warning**: i'm probably rewriting something, not coding
 
 
 
